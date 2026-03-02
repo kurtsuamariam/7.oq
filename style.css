@@ -1,0 +1,20 @@
+body{
+    background-color: aqua;
+}
+button{
+    border-radius: 50%;
+    
+    border: 1px solid red;
+
+}
+button:hover{
+   background-color: chartreuse;
+   color: black;
+}
+label{
+    margin: 30px;;
+  color: black;
+}
+input{
+    border-color:black
+}
